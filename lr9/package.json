@@ -1,0 +1,19 @@
+{
+  "name": "l910-framework",
+  "version": "1.0.0",
+  "description": "Minimalistic Node.js web framework lab (variant 19: cars)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "framework",
+    "lab",
+    "routing",
+    "middleware"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}

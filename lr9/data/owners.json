@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "fullName": "Ivan Petrov",
+    "age": 32,
+    "isVip": false,
+    "registeredAt": "2021-09-01T12:00:00.000Z",
+    "cars": [1]
+  },
+  {
+    "id": 2,
+    "fullName": "Anna Smirnova",
+    "age": 28,
+    "isVip": true,
+    "registeredAt": "2022-04-18T08:30:00.000Z",
+    "cars": [2, 3]
+  },
+  {
+    "id": 3,
+    "fullName": "John Doe",
+    "age": 45,
+    "isVip": false,
+    "registeredAt": "2020-11-25T16:45:00.000Z",
+    "cars": []
+  }
+]

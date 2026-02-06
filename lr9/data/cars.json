@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "brand": "Toyota",
+    "model": "Corolla",
+    "year": 2018,
+    "price": 13000,
+    "isAvailable": true,
+    "createdAt": "2022-01-15T10:00:00.000Z",
+    "features": ["air conditioning", "ABS", "cruise control"]
+  },
+  {
+    "id": 2,
+    "brand": "BMW",
+    "model": "320i",
+    "year": 2020,
+    "price": 28000,
+    "isAvailable": false,
+    "createdAt": "2023-05-20T14:30:00.000Z",
+    "features": ["leather seats", "navigation", "parking sensors"]
+  },
+  {
+    "id": 3,
+    "brand": "Tesla",
+    "model": "Model 3",
+    "year": 2021,
+    "price": 35000,
+    "isAvailable": true,
+    "createdAt": "2024-03-10T09:15:00.000Z",
+    "features": ["autopilot", "heated seats", "panoramic roof"]
+  }
+]
